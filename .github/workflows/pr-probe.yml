@@ -1,0 +1,12 @@
+name: PR Probe (non-target)
+on:
+  pull_request:
+    types: [opened, reopened]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: probe
+        run: echo ok
